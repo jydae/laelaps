@@ -29,13 +29,6 @@ cd laelaps-ad
 Open <http://127.0.0.1:8080>, create a project, drop the collector zip on
 the Ingestor tab.
 
-#### Roadmap
-
-- Azure support
-- CTF integration
-- Command(s) and technique description
-
-
 #### Disclaimer
 
 Laelaps is a security assessment tool. It is for directories you own, for
